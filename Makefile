@@ -3,7 +3,7 @@ TEX_FILES = $(shell find . -type f -name '*.tex')
 
 $(MAIN).pdf: $(MAIN).tex $(TEX_FILES)
 	lualatex -synctex 1 $(MAIN).tex
-	bibtex $(MAIN) || echo "no references"
+	biber $(MAIN) || echo "no references"
 	lualatex -synctex 1 $(MAIN).tex
 	lualatex -synctex 1 $(MAIN).tex
 
