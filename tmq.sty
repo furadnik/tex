@@ -380,7 +380,9 @@
 \def\algofont{\textsc}
 \def\algref#1{\algofont{\nameref{#1}}}
 \def\algorithm#1#2{\fce{\algofont{#1}}{#2}}
-\newenvironment{algor}[3]{\begin{minipage}{\textwidth}\begin{algo}[#1]\ \\ \AlgIn #2\\\AlgOut #3 \begin{algorithmic}[1]}{\end{algorithmic}\end{algo}\end{minipage}}
+\newenvironment{algor}[3]{\begin{minipage}{\textwidth}\begin{algo}[#1]\AlgIn #2\\\AlgOut #3 \begin{algorithmic}[1]\zcsetup{currentcounter=ALG@line}}{\end{algorithmic}\end{algo}\end{minipage}}
+\zcsetup{countertype={ALG@line=step}}
+
 
 \def\set#1{\left\{#1\right\}}
 \def\arr#1{\left[#1\right]}
